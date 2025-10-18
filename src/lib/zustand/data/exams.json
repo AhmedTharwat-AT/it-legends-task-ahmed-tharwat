@@ -1,0 +1,471 @@
+[
+  {
+    "id": 1,
+    "courseIds": [1],
+    "title": "SEO Fundamentals Quiz",
+    "description": "Test your knowledge of basic SEO concepts",
+    "timeInMinutes": 15,
+    "questions": [
+      {
+        "id": 1,
+        "question": "What does SEO stand for?",
+        "answers": [
+          "Search Engine Optimization",
+          "Social Engine Optimization",
+          "Search Element Organization",
+          "Site Engine Operation"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 2,
+        "question": "Which HTML tag is most important for SEO?",
+        "answers": ["<div>", "<span>", "<title>", "<section>"],
+        "correctAnswer": 2
+      },
+      {
+        "id": 3,
+        "question": "What is a backlink?",
+        "answers": [
+          "A link within your own website",
+          "A link from another website to yours",
+          "A broken link",
+          "A link in the footer"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 4,
+        "question": "What is keyword density?",
+        "answers": [
+          "The number of keywords on a page",
+          "The percentage of times a keyword appears in content",
+          "The weight of keywords in search results",
+          "The difficulty of ranking for a keyword"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 5,
+        "question": "What does 'crawling' mean in SEO?",
+        "answers": [
+          "Slow website loading",
+          "Moving down in search rankings",
+          "Search engines discovering your web pages",
+          "Copying content from other sites"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 6,
+        "question": "Which is a best practice for meta descriptions?",
+        "answers": [
+          "Use the same description for all pages",
+          "Keep it under 160 characters",
+          "Stuff it with keywords",
+          "Leave it blank"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "courseIds": [1],
+    "title": "Advanced SEO Strategies",
+    "description": "Test your understanding of advanced SEO techniques",
+    "timeInMinutes": 20,
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is a canonical URL?",
+        "answers": [
+          "The first URL you create",
+          "The preferred version of a web page",
+          "A URL with special characters",
+          "A shortened URL"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 2,
+        "question": "What does 'domain authority' measure?",
+        "answers": [
+          "Website loading speed",
+          "Number of pages on a site",
+          "Likelihood of ranking in search results",
+          "Age of the domain"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 3,
+        "question": "What is schema markup?",
+        "answers": [
+          "HTML code that helps search engines understand content",
+          "A type of keyword research",
+          "A link building strategy",
+          "A social media tag"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 4,
+        "question": "What is the purpose of robots.txt?",
+        "answers": [
+          "To speed up your website",
+          "To tell search engines which pages to crawl",
+          "To detect malicious bots",
+          "To create a sitemap"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 5,
+        "question": "What is a 301 redirect?",
+        "answers": [
+          "A temporary redirect",
+          "A permanent redirect",
+          "An error page",
+          "A mobile redirect"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 6,
+        "question": "What does 'SERP' stand for?",
+        "answers": [
+          "Search Engine Results Page",
+          "Site Engine Ranking Position",
+          "Social Engine Response Protocol",
+          "Search Entry Registration Page"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 7,
+        "question": "What is keyword density?",
+        "answers": [
+          "The number of keywords on a page",
+          "The percentage of times a keyword appears in content",
+          "The weight of keywords in search results",
+          "The difficulty of ranking for a keyword"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 8,
+        "question": "What is keyword density?",
+        "answers": [
+          "The number of keywords on a page",
+          "The percentage of times a keyword appears in content",
+          "The weight of keywords in search results",
+          "The difficulty of ranking for a keyword"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 9,
+        "question": "What is keyword density?",
+        "answers": [
+          "The number of keywords on a page",
+          "The percentage of times a keyword appears in content",
+          "The weight of keywords in search results",
+          "The difficulty of ranking for a keyword"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 10,
+        "question": "What is keyword density?",
+        "answers": [
+          "The number of keywords on a page",
+          "The percentage of times a keyword appears in content",
+          "The weight of keywords in search results",
+          "The difficulty of ranking for a keyword"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "courseIds": [2],
+    "title": "JavaScript Fundamentals Test",
+    "description": "Assess your knowledge of JavaScript basics",
+    "timeInMinutes": 18,
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is a closure in JavaScript?",
+        "answers": [
+          "A function that closes the browser",
+          "A function with access to its outer function's variables",
+          "A way to end a loop",
+          "A method to close files"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 2,
+        "question": "What does 'async' keyword do?",
+        "answers": [
+          "Makes code run faster",
+          "Creates a synchronous function",
+          "Returns a promise",
+          "Stops code execution"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": 3,
+        "question": "What is the difference between '==' and '==='?",
+        "answers": [
+          "No difference",
+          "'===' checks type and value, '==' only checks value",
+          "'==' is faster",
+          "'===' is deprecated"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 4,
+        "question": "What is event bubbling?",
+        "answers": [
+          "Events move from child to parent elements",
+          "Events are deleted",
+          "Events move from parent to child elements",
+          "Events are duplicated"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 5,
+        "question": "What does 'this' refer to in JavaScript?",
+        "answers": [
+          "Always the window object",
+          "The current execution context",
+          "The previous function",
+          "The global scope"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 6,
+        "question": "What is a Promise in JavaScript?",
+        "answers": [
+          "A type of variable",
+          "An object representing eventual completion of an async operation",
+          "A loop structure",
+          "A CSS property"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "courseIds": [2],
+    "title": "Advanced JavaScript Concepts",
+    "description": "Challenge yourself with advanced JavaScript topics",
+    "timeInMinutes": 25,
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the event loop in JavaScript?",
+        "answers": [
+          "A for loop that handles events",
+          "Mechanism that handles async callbacks",
+          "A way to listen to DOM events",
+          "A loop that creates events"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 2,
+        "question": "What does 'hoisting' mean?",
+        "answers": [
+          "Moving code to production",
+          "Variables and functions are moved to the top of their scope",
+          "Optimizing code performance",
+          "Creating nested functions"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 3,
+        "question": "What is destructuring in JavaScript?",
+        "answers": [
+          "Breaking code into smaller files",
+          "Extracting values from arrays or objects",
+          "Deleting unused variables",
+          "Compressing code"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 4,
+        "question": "What is the purpose of 'use strict'?",
+        "answers": [
+          "Makes code run faster",
+          "Enforces stricter parsing and error handling",
+          "Required for ES6 features",
+          "Enables TypeScript"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 5,
+        "question": "What is a higher-order function?",
+        "answers": [
+          "A function at the top of a file",
+          "A function that takes or returns another function",
+          "A function with many parameters",
+          "A complex mathematical function"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 6,
+        "question": "What does the spread operator (...) do?",
+        "answers": [
+          "Creates comments",
+          "Expands iterables into individual elements",
+          "Multiplies numbers",
+          "Concatenates strings"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "courseIds": [3],
+    "title": "Web Development Fundamentals",
+    "description": "Test your knowledge of HTML, CSS, and JavaScript basics",
+    "timeInMinutes": 20,
+    "questions": [
+      {
+        "id": 1,
+        "question": "What does HTML stand for?",
+        "answers": [
+          "Hyper Text Markup Language",
+          "High Tech Modern Language",
+          "Home Tool Markup Language",
+          "Hyperlinks and Text Markup Language"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 2,
+        "question": "Which CSS property controls text size?",
+        "answers": ["text-size", "font-size", "text-style", "font-weight"],
+        "correctAnswer": 1
+      },
+      {
+        "id": 3,
+        "question": "What is the correct HTML tag for the largest heading?",
+        "answers": ["<heading>", "<h6>", "<h1>", "<head>"],
+        "correctAnswer": 2
+      },
+      {
+        "id": 4,
+        "question": "How do you select an element with id 'demo' in CSS?",
+        "answers": [".demo", "#demo", "*demo", "demo"],
+        "correctAnswer": 1
+      },
+      {
+        "id": 5,
+        "question": "Which JavaScript method adds an element to an array?",
+        "answers": ["push()", "add()", "append()", "insert()"],
+        "correctAnswer": 0
+      },
+      {
+        "id": 6,
+        "question": "What does CSS stand for?",
+        "answers": [
+          "Computer Style Sheets",
+          "Cascading Style Sheets",
+          "Creative Style Sheets",
+          "Colorful Style Sheets"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "courseIds": [3],
+    "title": "Advanced Web Development",
+    "description": "Challenge your web development skills",
+    "timeInMinutes": 22,
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the box model in CSS?",
+        "answers": [
+          "A 3D modeling technique",
+          "Content, padding, border, and margin around elements",
+          "A flexbox container",
+          "A grid layout system"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 2,
+        "question": "What is the purpose of the <meta> tag?",
+        "answers": [
+          "To create metadata about the HTML document",
+          "To add comments",
+          "To include external scripts",
+          "To define page structure"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 3,
+        "question": "What does 'responsive design' mean?",
+        "answers": [
+          "Fast loading websites",
+          "Websites that adapt to different screen sizes",
+          "Interactive animations",
+          "Server-side rendering"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 4,
+        "question": "What is Flexbox used for?",
+        "answers": [
+          "Creating flexible images",
+          "Layout design with flexible containers",
+          "Making text flexible",
+          "Database flexibility"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": 5,
+        "question": "What is the DOM?",
+        "answers": [
+          "Document Object Model",
+          "Data Object Management",
+          "Dynamic Object Method",
+          "Display Output Module"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": 6,
+        "question": "What is the purpose of media queries?",
+        "answers": [
+          "To query databases",
+          "To apply CSS based on device characteristics",
+          "To load images",
+          "To create animations"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  }
+]
