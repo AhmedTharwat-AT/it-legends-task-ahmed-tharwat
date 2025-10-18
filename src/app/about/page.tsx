@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function AboutPage() {
   return (
     <div className="container mx-auto px-4 py-8">
@@ -14,12 +16,12 @@ export default function AboutPage() {
         for everyone, from beginners to advanced professionals.
       </p>
       <div className="text-center">
-        <a
+        <Link
           href="/courses"
           className="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition font-geist-sans"
         >
           Explore Our Courses
-        </a>
+        </Link>
       </div>
     </div>
   );

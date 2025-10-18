@@ -10,7 +10,7 @@ import { useState } from "react";
 
 function CourseComments({ comments }: { comments: Comment[] }) {
   const [commentText, setCommentText] = useState("");
-  const { courses, addComment } = useCourseStore();
+  const { addComment } = useCourseStore();
 
   const resolvedParams = useParams();
   const courseId = Number(resolvedParams.courseId);
